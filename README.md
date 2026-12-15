@@ -24,7 +24,7 @@ Every project is built for one fictional client, so the work reads like real man
 | 01 | [Service desk and ITIL workflow (ServiceNow)](01-servicenow-helpdesk/) | L1 | ServiceNow, ITIL, SLAs, knowledge base | 🔜 Planned |
 | 02 | [Active Directory domain lab](02-active-directory-lab/) | L1/L2 | AD DS, DNS, OUs, groups, NTFS shares, print server | ✅ Complete |
 | 03 | [Group Policy and onboarding/offboarding](03-group-policy-onboarding/) | L1/L2 | GPO, joiner-mover-leaver, PowerShell | ✅ Complete |
-| 04 | [Microsoft 365 administration](04-m365-administration/) | L1/L2 | Exchange Online, Teams, SharePoint, licensing | 🔜 Planned |
+| 04 | [Microsoft 365 administration](04-m365-administration/) | L1/L2 | Exchange Online, Teams, SharePoint, licensing | ✅ Complete |
 | 05 | [Entra ID identity and access security](05-entra-id-security/) | L2 | MFA, Conditional Access, SSPR, hybrid identity | 🔜 Planned |
 | 06 | [Intune endpoint and mobile device management](06-intune-endpoint-mobile/) | L2 | Intune, Autopilot, compliance, BitLocker, iOS/Android | 🔜 Planned |
 | 07 | [Network troubleshooting lab](07-network-troubleshooting/) | L1/L2 | DHCP, DNS, VLANs, VPN, OSI troubleshooting | 🔜 Planned |
